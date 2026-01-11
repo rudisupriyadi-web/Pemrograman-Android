@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "4247051750",
+    "project_id": "smart-quiz-a8b36",
+    "storage_bucket": "smart-quiz-a8b36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4247051750:android:208dc5a663195492efca27",
+        "android_client_info": {
+          "package_name": "com.example.smart_quiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATZ1vUse4TlhKwL5fFp9gGopMZAKGIZwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
